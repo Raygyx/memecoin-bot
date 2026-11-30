@@ -2,7 +2,8 @@ import requests
 from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
-TOKEN = "9005443097:AAFlm-Mc-2eyihLEHHR8gXsEpJh3WDdW-Ks"
+import os
+TOKEN = os.getenv("TELEGRAM_TOKEN")
 MIO_ID = 792899484
 
 def formatta_numero(n):
